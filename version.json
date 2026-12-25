@@ -1,10 +1,10 @@
 {
-  "version": "2.0.1",
-  "tag": "v2.0.1",
+  "version": "2.0.2",
+  "tag": "v2.0.2",
   "asset_name": "ErSupportHelper.exe",
-  "sha256": "ba71362f412a59c413754c9cfd189eadc153cc614e70d28bb471d0ea9e907285",
+  "sha256": "0ab10e547ff3201826015e8d31263ed2085d54c496a76b2dba2bbe1a1ddbe9fc",
   "download_url": "https://github.com/eren-6c/Eren-Xiters-Support-Helper/releases/latest/download/ErSupportHelper.exe",
-  "release_url": "https://github.com/eren-6c/Eren-Xiters-Support-Helper/releases/tag/v2.0.1",
-  "notes": "Copy Code button changes to Copied on click; session expiry increased to 1 hour.",
-  "published_at": "2026-12-26T01:05:00+05:00"
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Support-Helper/releases/tag/v2.0.2",
+  "notes": "Automatic reconnect after temporary network/WebSocket drops using the same session code.",
+  "published_at": "2026-12-26T01:30:00+05:00"
 }
