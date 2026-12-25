@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tag": "v2.0.0",
+  "asset_name": "ErSupportHelper.exe",
+  "sha256": "57c338d12da6ecb4acab3dc6093db7236b5d4d33b51aabcf7193feb8fc5bbe4d",
+  "download_url": "https://github.com/eren-6c/Eren-Xiters-Support-Helper/releases/latest/download/ErSupportHelper.exe",
+  "release_url": "https://github.com/eren-6c/Eren-Xiters-Support-Helper/releases/tag/v2.0.0",
+  "notes": "Stable Supabase Realtime transport; no server.txt/tunnel URLs; simplified client UI; full shell + file transfer; automatic GitHub updates.",
+  "published_at": "2026-12-26T01:00:00+05:00"
+}
